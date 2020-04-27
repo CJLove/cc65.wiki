@@ -1,1 +1,10 @@
-Welcome to the cc65 wiki!
+This wiki is intended to track progress as CC65 is updated to support the Commander X16 r37 rom.  Ultimately changes in this fork will be submitted upstream as a pull request.
+
+## Changes
+- cx16.h - updates to `__vera` structure for full Vera registers
+- fixes for `waitvsync()` and `kbhit()`
+- fixes for `get_tv()` and `set_tv()`
+- cx16.inc - some updates for address changes (work in progress)
+
+## Known issues
+- `vpeek()` and `vpoke()` aren't playing nice with subsequent accesses to VERA.data0
