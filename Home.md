@@ -5,6 +5,6 @@ This wiki is intended to track progress as CC65 is updated to support the Comman
 - fixes for `waitvsync()` and `kbhit()`
 - fixes for `get_tv()` and `set_tv()`
 - cx16.inc - some updates for kernal address changes and full Vera registers (work in progress)
+- fix for `vpeek()` and `vpoke()` interfering with subsequent `VERA.data0` access
 
 ## Known issues
-- `vpeek()` and `vpoke()` aren't playing nice with subsequent accesses to VERA.data0
