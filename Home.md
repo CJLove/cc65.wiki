@@ -5,7 +5,9 @@ This wiki is intended to track progress as CC65 is updated to support the Comman
 - fixes for `waitvsync()` and `kbhit()`
 - fixes for `get_tv()` and `set_tv()`
 - cx16.inc - some updates for kernal address changes and full Vera registers (work in progress)
-- fix for `vpeek()` and `vpoke()` interfering with subsequent `VERA.data0` access
 - update for `bordercolor()` to access VERA `DC_BORDER` register directly
+
+## Related changes
+- See https://github.com/CJLove/x16-demo/tree/r37-fix for updates to the cc65-sprite demo program
 
 ## Known issues
