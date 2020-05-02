@@ -10,4 +10,7 @@ This wiki is intended to track progress as CC65 is updated to support the Comman
 ## Related changes
 - See https://github.com/CJLove/x16-demo/tree/r37-fix for updates to the cc65-sprite and cc65-audio demo programs
 
+## Tests
+- See https://github.com/CJLove/x16-cc65-testprogs for a collection of small test programs exercising cx16.lib functions potentially affected by the port to r37.
+
 ## Known issues
