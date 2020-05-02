@@ -13,4 +13,5 @@ This wiki is intended to track progress as CC65 is updated to support the Comman
 ## Tests
 - See https://github.com/CJLove/x16-cc65-testprogs for a collection of small test programs exercising cx16.lib functions potentially affected by the port to r37.
 
-## Known issues
+## Status
+- PR https://github.com/cc65/cc65/pull/1029 submitted to CC65
