@@ -8,6 +8,6 @@ This wiki is intended to track progress as CC65 is updated to support the Comman
 - update for `bordercolor()` to access VERA `DC_BORDER` register directly
 
 ## Related changes
-- See https://github.com/CJLove/x16-demo/tree/r37-fix for updates to the cc65-sprite demo program
+- See https://github.com/CJLove/x16-demo/tree/r37-fix for updates to the cc65-sprite and cc65-audio demo programs
 
 ## Known issues
